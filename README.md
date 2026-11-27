@@ -1,8 +1,7 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on decentralised web (or web3);
-- 🦀 Upgrading my Rust skills;
-- 📫 Reach me at: wirednkod [AT] gmail [DOT] com;
+- 🔭 I’m currently building stuff and implementing ideas;
+- 📫 Reach me at: i [AT] wirednkod [DOT] com;
 - 😄 Smile - always smile!
 <!--
 <a href="https://github.com/anuraghazra/github-readme-stats">
